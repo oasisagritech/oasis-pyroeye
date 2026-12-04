@@ -1,0 +1,23 @@
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+bench,P01,Host,Pi Zero 2 W with header (bench) / Pi 4 Model B 2 GB (field),1,18,25,Local sourcing estimate
+bench,P02,Thermocouple,Type K ungrounded MI 3 mm sheath rated 1000 C continuous with K extension pair,2,15,22,Local sourcing estimate
+bench,P03,Converter,MAX31855K breakout 3.3 V SPI with cold junction compensation,2,9,14,Local sourcing estimate
+bench,P04,Clock,DS3231SN 3.3 V noncharging module with compatible backup cell,1,4,7,Local sourcing estimate
+bench,P05,Scale ADC,HX711 single rail 3.3 V breakout with AVDD tied to supply,1,3,5,Local sourcing estimate
+bench,P06,Scale cell,TAL220 class 50 kg full bridge with matching platform and stops,1,18,25,Local sourcing estimate
+bench,P07,Housing,Instrument box (bench) / IP65 gasketed aluminum box with internal plate (field),1,10,15,Local sourcing estimate
+bench,P08,Power,Regulated 5 V supply matched to host,1,8,12,Local sourcing estimate
+bench,P09,Storage,High endurance microSD 32 GB,1,8,12,Local sourcing estimate
+bench,P10,Mounting,Matched probe fittings glands terminals leads standoffs and labels per station,1,12,18,Local sourcing estimate
+bench,P11,Evidence pack,Numbered seals sample bags and independent removable archive media,1,11,19,Local sourcing estimate
+field,P01,Host,Pi Zero 2 W with header (bench) / Pi 4 Model B 2 GB (field),2,42,54,Local sourcing estimate
+field,P02,Thermocouple,Type K ungrounded MI 3 mm sheath rated 1000 C continuous with K extension pair,4,17,23,Local sourcing estimate
+field,P03,Converter,MAX31855K breakout 3.3 V SPI with cold junction compensation,4,10,15,Local sourcing estimate
+field,P04,Clock,DS3231SN 3.3 V noncharging module with compatible backup cell,2,5,8,Local sourcing estimate
+field,P05,Scale ADC,HX711 single rail 3.3 V breakout with AVDD tied to supply,2,3,5,Local sourcing estimate
+field,P06,Scale cell,TAL220 class 50 kg full bridge with matching platform and stops,2,20,28,Local sourcing estimate
+field,P07,Housing,Instrument box (bench) / IP65 gasketed aluminum box with internal plate (field),2,22,34,Local sourcing estimate
+field,P08,Power,Regulated 5 V supply matched to host,2,10,15,Local sourcing estimate
+field,P09,Storage,High endurance microSD 32 GB,2,9,14,Local sourcing estimate
+field,P10,Mounting,Matched probe fittings glands terminals leads standoffs and labels per station,2,15,21,Local sourcing estimate
+field,P11,Evidence pack,Numbered seals sample bags and independent removable archive media,2,10,20,Local sourcing estimate

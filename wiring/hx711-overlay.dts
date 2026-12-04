@@ -1,0 +1,23 @@
+/dts-v1/;
+/plugin/;
+/ {
+    compatible = "brcm,bcm2835";
+    fragment@0 {
+        target-path = "/";
+        __overlay__ {
+            scale_supply: scale-supply {
+                compatible = "regulator-fixed";
+                regulator-name = "scale-3v3";
+                regulator-min-microvolt = <3300000>;
+                regulator-max-microvolt = <3300000>;
+                regulator-always-on;
+            };
+            scale-adc {
+                compatible = "avia,hx711";
+                dout-gpios = <&gpio 17 0>;
+                sck-gpios = <&gpio 27 0>;
+                avdd-supply = <&scale_supply>;
+            };
+        };
+    };
+};

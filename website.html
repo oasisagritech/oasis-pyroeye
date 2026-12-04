@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PyroEye build kit | Oasis Agritech</title>
+<link rel="canonical" href="https://oasisagritech.org/products/pyroeye/">
+<meta name="description" content="Record core and afterburner temperatures at the kiln. Weigh each batch and follow the bag IDs to the plot where the char is mixed into soil."><link rel="stylesheet" href="/assets/css/site.css"><link rel="stylesheet" href="/products/salinityeye/style.css"><!-- oa:css --><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&family=Unbounded:wght@400;600;700&display=swap"><link rel="stylesheet" href="/assets/css/chrome.css"><!-- /oa:css --></head><body><!-- oa:head -->
+<header class="oa-head"><a class="oa-brand" href="/"><img src="/assets/img/mark.svg" alt="" width="30" height="30">Oasis Agritech</a><nav class="oa-nav" aria-label="Main"><a href="/#products">Products</a><a class="oa-here" href="/products/pyroeye/" aria-current="page">PyroEye</a><a href="https://github.com/oasisagritech/oasis-pyroeye">GitHub</a></nav></header>
+<!-- /oa:head -->
+<main>
+<section class="intro">
+  <p>Biochar production / Research prototype</p>
+  <h1>PyroEye</h1>
+  <p>Fit one probe at the kiln core and one at the syngas afterburner. The node records both temperatures and the scale reading every five seconds. One batch ID links the feedstock, the cooled char and the soil application.</p>
+
+</section>
+<section>
+  <h2>At the kiln</h2>
+  <p>Two mineral-insulated K-type probes rated to 1,000 °C feed separate MAX31855K converters. The process record covers the 400–750 °C working range and retains readings outside it. A core reading below 450 °C gets a flag. A disconnected probe leaves a fault in the record.</p>
+  <p>Weigh each charge and each bag on the HX711 scale. Record tare and moisture for feedstock and char so both sides of the batch balance use dry kilograms. Retain a sealed char sample for organic carbon and molar H/C<sub>org</sub> testing.</p>
+
+</section>
+<section>
+  <h2>From bag to plot</h2>
+  <p>Mark each bag with its batch and bag ID. At incorporation, record the plot, dry kilograms, depth and GPS position. Keep the original photographs, time, location accuracy and witness record with the batch.</p>
+
+</section>
+<section>
+  <h2>Check the record</h2>
+  <p>The logger writes JSON lines to local storage and exports CSV. Each row carries the previous row’s SHA-256 hash. A reviewer can check the file against a final hash held by a second person. Gaps split the temperature record into separate observed spans. Reactor flow and probe placement determine how those spans relate to the time material spent at temperature.</p>
+  <p>The kit runs offline. A reviewer can trace the applied mass back to the kiln and examine the lab and field evidence for a durable carbon removal assessment.</p>
+
+</section>
+<section>
+  <h2>Choose a build</h2>
+  <dl>
+    <dt>Bench / Single-Kiln Kit · $140–$210</dt>
+    <dd>One host, two probes, one scale and a local clock. Check one station before fitting it at a kiln.</dd>
+    <dt>Multi-Kiln Field Node · $380–$550</dt>
+    <dd>Two independent stations in gasketed metal boxes. Each kiln keeps its own clock, scale and file.</dd>
+  </dl>
+  <p>Estimated parts totals in US dollars. Use existing kiln ports and a phone for plot photographs. Reference instruments, lab work, freight and installation are separate.</p>
+
+</section>
+<section>
+  <h2>Build kit</h2>
+  <p>The kit includes a parts list, an enclosure plate pattern, a pinout, an offline logger, reference checks and a field protocol. Verify the assembled instruments before the first production run.</p>
+<p><a class="btn btn-heat" href="/downloads/pyroeye-kit.zip">Download build kit</a> · <a href="kit/README.md">Workshop manual</a> · <a href="kit/protocols/field_protocol.md">Field protocol</a></p></section>
+<section><h2>What it cannot tell you</h2><p>One probe measures its own position in the kiln. A reviewer also needs material movement, lab results and field evidence to assess durable carbon storage.</p></section></main><!-- oa:foot -->
+<footer class="oa-foot"><div class="oa-foot-in"><div><strong>Oasis Agritech</strong><br>Engineering projects and field research, Egypt<br>Developed by Hicham Haddad · <a href="mailto:info@oasisagritech.org">info@oasisagritech.org</a></div><div><a href="/#products">All products</a> · <a href="https://github.com/oasisagritech/oasis-pyroeye">Source on GitHub</a><br>Code under the MIT License. Prototypes are research tools and do not diagnose disease.</div></div></footer>
+<!-- /oa:foot -->
+</body></html>
