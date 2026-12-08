@@ -29,3 +29,9 @@ Check the export exit status before using the CSV. The verifier reports an error
 ## Build status and cost
 
 Prototype design. Verify both probe channels, the scale, the clock and power-loss recovery on the assembled station. BOM figures are planning estimates per unit in USD. The field build covers two kilns logging at the same time. Supply an existing platform foundation, approved kiln ports, phone with offline GPS, calibration equipment and lab access. Confirm capacity before weighing full bags. Freight, taxes and labour are outside the estimate.
+
+## License
+
+- Software: MIT, see [LICENSE](LICENSE).
+- Hardware design (the enclosure in [enclosure/](enclosure/), the wiring in [wiring/](wiring/) and the parts list, [BOM.csv](BOM.csv)): CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0), see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
+- Documentation (this README and the other written guides, protocols and data sheets): Creative Commons Attribution 4.0 (CC BY 4.0), see [LICENSE-DOCS.txt](LICENSE-DOCS.txt).
