@@ -2,7 +2,7 @@
 
 Record two temperatures and a scale reading at one kiln. Carry the batch ID from residue intake to the plot where the char is mixed into soil. The two-kiln build uses two identical station layouts and a separate log at each kiln.
 
-[Parts and quantities](BOM.csv) · [Internal plate](enclosure/plate.scad) · [Pinout and setup](wiring/pinout.md) · [Offline logger](software/logger.py) · [Reference check](tests/check_reference.py) · [Field protocol](protocols/field_protocol.md)
+[Parts and quantities](BOM.csv) · [Internal plate](enclosure/plate.scad) · [Pinout and setup](wiring/pinout.md) · [Offline logger](software/logger.py) · [Reference check](tests/check_reference.py) · [Field protocol](protocols/field_protocol.md) · [Virtual build](sim/README.md)
 
 ## Run a bench replay
 

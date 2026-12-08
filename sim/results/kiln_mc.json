@@ -1,0 +1,60 @@
+{
+  "note": "Predicted from assumed kiln behaviour and part tolerances; not measured.",
+  "runs": 2000,
+  "seed": 20261208,
+  "linearisation_error_c": {
+    "400": -2.7473592402365057,
+    "450": -1.4100203508092477,
+    "500": 0.1453629227638089,
+    "600": 3.3772652388797724,
+    "700": 5.7127628646186395,
+    "750": 6.202151371256946
+  },
+  "reference_check": {
+    "tolerance 3": {
+      "in_spec_pass": 0.6945,
+      "8C_off_pass": 0.0575,
+      "class1_probe_pass": 0.818
+    },
+    "tolerance 4": {
+      "in_spec_pass": 0.852,
+      "8C_off_pass": 0.148,
+      "class1_probe_pass": 0.9435
+    },
+    "tolerance 5": {
+      "in_spec_pass": 0.94,
+      "8C_off_pass": 0.259,
+      "class1_probe_pass": 0.9985
+    },
+    "tolerance 6": {
+      "in_spec_pass": 0.988,
+      "8C_off_pass": 0.406,
+      "class1_probe_pass": 1.0
+    },
+    "tolerance 8": {
+      "in_spec_pass": 1.0,
+      "8C_off_pass": 0.732,
+      "class1_probe_pass": 1.0
+    }
+  },
+  "coverage": {
+    "perfect channel": {
+      "covered_mean_abs_error_pct": 1.073485602429371,
+      "covered_p90_abs_error_pct": 1.280628381431239,
+      "longest_span_mean_abs_error_pct": 1.620386657332025,
+      "dips_below_450_not_seen": 0.18138424821002386
+    },
+    "after a passed 3 degC reference check": {
+      "covered_mean_abs_error_pct": 1.1459733014148683,
+      "covered_p90_abs_error_pct": 1.478881352330222,
+      "longest_span_mean_abs_error_pct": 2.335717257152769,
+      "dips_below_450_not_seen": 0.29245283018867924
+    },
+    "in-specification, unchecked (+-5.4 degC)": {
+      "covered_mean_abs_error_pct": 2.3174321732055354,
+      "covered_p90_abs_error_pct": 2.5025173655980204,
+      "longest_span_mean_abs_error_pct": 5.508039488789073,
+      "dips_below_450_not_seen": 0.24845995893223818
+    }
+  }
+}
