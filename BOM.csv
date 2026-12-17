@@ -1,7 +1,7 @@
 variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
 bench,P01,Host: Raspberry Pi Zero 2 WH (pre-soldered header),Adafruit 6008,1,18,22,Adafruit / DigiKey
 bench,P02,Thermocouple: Omega KMQXL-125U-12,"Type K, ungrounded, 1/8 in (3.2 mm) Super OMEGACLAD XL sheath, 12 in, 1150 °C max, miniature male plug. Order special limits of error (IEC class 1) and a calibration certificate",2,80,90,Omega (dwyeromega.com)
-bench,P02a,Probe socket: Omega SMPW-K-F,"Type K miniature female connector with write-on window, one per probe",2,6,10,Omega (confirm price)
+bench,P02a,Probe socket: Omega SMPW-K-F,"Type K miniature female connector with write-on window, one per probe",2,7,10,"Omega, via Transcat or TestEquity (US); similar SMP-K-F $7.12 and SMPW-CC-K-F $7.43, checked 2026-12-17"
 bench,P02b,Extension wire: Omega EXPP-K-24S-25,"Type K extension, 24 AWG stranded, PFA, 25 ft spool: two runs from the kiln ports to the box",1,42,45,Omega / Transcat
 bench,P03,Converter: Adafruit 269 MAX31855K thermocouple amplifier,"3.3 V SPI, cold-junction compensated, terminal block for the K pair",2,14.95,16,Adafruit / DigiKey
 bench,P04,Clock: Adafruit 5188 DS3231 precision RTC (STEMMA QT),Non-charging; I²C 0x68,1,13.95,15,Adafruit / DigiKey
@@ -17,7 +17,7 @@ bench,P10,"Mounting: Cable glands, terminals, standoffs and labels","PG7 nylon I
 bench,P11,"Evidence pack: Numbered tamper seals, sample bags, spare microSD",For the witness copy and lab samples,1,11,19,Uline / Amazon US
 field,P01,Host: Raspberry Pi 4 Model B 2 GB,Adafruit 4292; list price $67.50 since 1 Oct 2026,2,67.5,75,Adafruit / DigiKey / Raspberry Pi approved reseller
 field,P02,Thermocouple: Omega KMQXL-125U-12,"Type K, ungrounded, 1/8 in (3.2 mm) Super OMEGACLAD XL sheath, 12 in, 1150 °C max, miniature male plug. Order special limits of error (IEC class 1) and a calibration certificate",4,80,90,Omega (dwyeromega.com)
-field,P02a,Probe socket: Omega SMPW-K-F,"Type K miniature female connector with write-on window, one per probe",4,6,10,Omega (confirm price)
+field,P02a,Probe socket: Omega SMPW-K-F,"Type K miniature female connector with write-on window, one per probe",4,7,10,"Omega, via Transcat or TestEquity (US); similar SMP-K-F $7.12 and SMPW-CC-K-F $7.43, checked 2026-12-17"
 field,P02b,Extension wire: Omega EXPP-K-24S-25,"Type K extension, 24 AWG stranded, PFA, 25 ft spool: two runs from the kiln ports to the box",2,42,45,Omega / Transcat
 field,P03,Converter: Adafruit 269 MAX31855K thermocouple amplifier,"3.3 V SPI, cold-junction compensated, terminal block for the K pair",4,14.95,16,Adafruit / DigiKey
 field,P04,Clock: Adafruit 5188 DS3231 precision RTC (STEMMA QT),Non-charging; I²C 0x68,2,13.95,15,Adafruit / DigiKey
