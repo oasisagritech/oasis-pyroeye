@@ -1,0 +1,16 @@
+[Unit]
+Description=PyroEye kiln logger
+After=time-sync.target
+
+[Service]
+Type=simple
+User=pyroeye
+ExecStart=/opt/pyroeye/deploy/run_station.sh
+# A crash or a clock that is not yet set restarts the logger in a new segment; a clean stop does not.
+Restart=on-failure
+RestartSec=30
+StartLimitIntervalSec=0
+KillSignal=SIGINT
+
+[Install]
+WantedBy=multi-user.target

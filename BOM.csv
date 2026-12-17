@@ -1,23 +1,33 @@
 variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
-bench,P01,Host,Pi Zero 2 W with header (bench) / Pi 4 Model B 2 GB (field),1,18,25,Local sourcing estimate
-bench,P02,Thermocouple,Type K ungrounded MI 3 mm sheath rated 1000 C continuous with K extension pair,2,15,22,Local sourcing estimate
-bench,P03,Converter,MAX31855K breakout 3.3 V SPI with cold junction compensation,2,9,14,Local sourcing estimate
-bench,P04,Clock,DS3231SN 3.3 V noncharging module with compatible backup cell,1,4,7,Local sourcing estimate
-bench,P05,Scale ADC,HX711 single rail 3.3 V breakout with AVDD tied to supply,1,3,5,Local sourcing estimate
-bench,P06,Scale cell,TAL220 class 50 kg full bridge with matching platform and stops,1,18,25,Local sourcing estimate
-bench,P07,Housing,Instrument box (bench) / IP65 gasketed aluminum box with internal plate (field),1,10,15,Local sourcing estimate
-bench,P08,Power,Regulated 5 V supply matched to host,1,8,12,Local sourcing estimate
-bench,P09,Storage,High endurance microSD 32 GB,1,8,12,Local sourcing estimate
-bench,P10,Mounting,Matched probe fittings glands terminals leads standoffs and labels per station,1,12,18,Local sourcing estimate
-bench,P11,Evidence pack,Numbered seals sample bags and independent removable archive media,1,11,19,Local sourcing estimate
-field,P01,Host,Pi Zero 2 W with header (bench) / Pi 4 Model B 2 GB (field),2,42,54,Local sourcing estimate
-field,P02,Thermocouple,Type K ungrounded MI 3 mm sheath rated 1000 C continuous with K extension pair,4,17,23,Local sourcing estimate
-field,P03,Converter,MAX31855K breakout 3.3 V SPI with cold junction compensation,4,10,15,Local sourcing estimate
-field,P04,Clock,DS3231SN 3.3 V noncharging module with compatible backup cell,2,5,8,Local sourcing estimate
-field,P05,Scale ADC,HX711 single rail 3.3 V breakout with AVDD tied to supply,2,3,5,Local sourcing estimate
-field,P06,Scale cell,TAL220 class 50 kg full bridge with matching platform and stops,2,20,28,Local sourcing estimate
-field,P07,Housing,Instrument box (bench) / IP65 gasketed aluminum box with internal plate (field),2,22,34,Local sourcing estimate
-field,P08,Power,Regulated 5 V supply matched to host,2,10,15,Local sourcing estimate
-field,P09,Storage,High endurance microSD 32 GB,2,9,14,Local sourcing estimate
-field,P10,Mounting,Matched probe fittings glands terminals leads standoffs and labels per station,2,15,21,Local sourcing estimate
-field,P11,Evidence pack,Numbered seals sample bags and independent removable archive media,2,10,20,Local sourcing estimate
+bench,P01,Host: Raspberry Pi Zero 2 WH (pre-soldered header),Adafruit 6008,1,18,22,Adafruit / DigiKey
+bench,P02,Thermocouple: Omega KMQXL-125U-12,"Type K, ungrounded, 1/8 in (3.2 mm) Super OMEGACLAD XL sheath, 12 in, 1150 °C max, miniature male plug. Order special limits of error (IEC class 1) and a calibration certificate",2,80,90,Omega (dwyeromega.com)
+bench,P02a,Probe socket: Omega SMPW-K-F,"Type K miniature female connector with write-on window, one per probe",2,6,10,Omega (confirm price)
+bench,P02b,Extension wire: Omega EXPP-K-24S-25,"Type K extension, 24 AWG stranded, PFA, 25 ft spool: two runs from the kiln ports to the box",1,42,45,Omega / Transcat
+bench,P03,Converter: Adafruit 269 MAX31855K thermocouple amplifier,"3.3 V SPI, cold-junction compensated, terminal block for the K pair",2,14.95,16,Adafruit / DigiKey
+bench,P04,Clock: Adafruit 5188 DS3231 precision RTC (STEMMA QT),Non-charging; I²C 0x68,1,13.95,15,Adafruit / DigiKey
+bench,P04a,Clock cell: CR1220 3 V lithium coin cell,Backup cell for the DS3231,1,0.95,2,Adafruit 380 / DigiKey
+bench,P04b,Clock cable: STEMMA QT to female header cable 150 mm,DS3231 to Pi pins 1 3 5 6,1,0.95,2,Adafruit 4397
+bench,P05,Scale ADC: SparkFun SEN-13879 HX711 load cell amplifier,Tie VCC and VDD both to 3.3 V (single rail),1,11.5,12.5,SparkFun / DigiKey
+bench,P06,Scale cell: Phidgets 3135_0 micro load cell 0–50 kg,"Single-point bar (CZL635 class), full bridge, 4 wires",1,8,12,Phidgets / RobotShop US
+bench,P06a,Scale platform: 6061 aluminium plate 12 × 12 × 1/4 in,"Two plates: base and pan, drilled for the cell's M5/M6 holes, with stops",2,15,22,OnlineMetals / McMaster-Carr
+bench,P07,Housing: Hammond 1590WE die-cast aluminium box,"IP65, 188 × 120 × 82 mm, fits the 140 × 90 mm internal plate",1,22,30,DigiKey HM596-ND / Mouser
+bench,P08,"Power: Raspberry Pi 12.5 W micro-USB supply, 5.1 V 2.5 A",Matches the Zero 2 WH,1,8,10,Adafruit 1995 / Raspberry Pi approved reseller
+bench,P09,Storage: SanDisk High Endurance microSD 32 GB,SDSQQNR-032G-GN6IA,1,8,12,Amazon US / B&H
+bench,P10,"Mounting: Cable glands, terminals, standoffs and labels","PG7 nylon IP68 glands (×3), M2.5 nylon standoffs, ferrules, cable ties, label sheet",1,12,18,DigiKey / McMaster-Carr
+bench,P11,"Evidence pack: Numbered tamper seals, sample bags, spare microSD",For the witness copy and lab samples,1,11,19,Uline / Amazon US
+field,P01,Host: Raspberry Pi 4 Model B 2 GB,Adafruit 4292; list price $67.50 since 1 Oct 2026,2,67.5,75,Adafruit / DigiKey / Raspberry Pi approved reseller
+field,P02,Thermocouple: Omega KMQXL-125U-12,"Type K, ungrounded, 1/8 in (3.2 mm) Super OMEGACLAD XL sheath, 12 in, 1150 °C max, miniature male plug. Order special limits of error (IEC class 1) and a calibration certificate",4,80,90,Omega (dwyeromega.com)
+field,P02a,Probe socket: Omega SMPW-K-F,"Type K miniature female connector with write-on window, one per probe",4,6,10,Omega (confirm price)
+field,P02b,Extension wire: Omega EXPP-K-24S-25,"Type K extension, 24 AWG stranded, PFA, 25 ft spool: two runs from the kiln ports to the box",2,42,45,Omega / Transcat
+field,P03,Converter: Adafruit 269 MAX31855K thermocouple amplifier,"3.3 V SPI, cold-junction compensated, terminal block for the K pair",4,14.95,16,Adafruit / DigiKey
+field,P04,Clock: Adafruit 5188 DS3231 precision RTC (STEMMA QT),Non-charging; I²C 0x68,2,13.95,15,Adafruit / DigiKey
+field,P04a,Clock cell: CR1220 3 V lithium coin cell,Backup cell for the DS3231,2,0.95,2,Adafruit 380 / DigiKey
+field,P04b,Clock cable: STEMMA QT to female header cable 150 mm,DS3231 to Pi pins 1 3 5 6,2,0.95,2,Adafruit 4397
+field,P05,Scale ADC: SparkFun SEN-13879 HX711 load cell amplifier,Tie VCC and VDD both to 3.3 V (single rail),2,11.5,12.5,SparkFun / DigiKey
+field,P06,Scale cell: Phidgets 3135_0 micro load cell 0–50 kg,"Single-point bar (CZL635 class), full bridge, 4 wires",2,8,12,Phidgets / RobotShop US
+field,P06a,Scale platform: 6061 aluminium plate 12 × 12 × 1/4 in,"Two plates: base and pan, drilled for the cell's M5/M6 holes, with stops",4,15,22,OnlineMetals / McMaster-Carr
+field,P07,Housing: Hammond 1590WE die-cast aluminium box,"IP65, 188 × 120 × 82 mm, fits the 140 × 90 mm internal plate",2,22,30,DigiKey HM596-ND / Mouser
+field,P08,"Power: Raspberry Pi 15 W USB-C supply, 5.1 V 3 A",Adafruit 4298,2,8.74,10,Adafruit / DigiKey
+field,P09,Storage: SanDisk High Endurance microSD 32 GB,SDSQQNR-032G-GN6IA,2,8,12,Amazon US / B&H
+field,P10,"Mounting: Cable glands, terminals, standoffs and labels","PG7 nylon IP68 glands (×3), M2.5 nylon standoffs, ferrules, cable ties, label sheet",2,12,18,DigiKey / McMaster-Carr
+field,P11,"Evidence pack: Numbered tamper seals, sample bags, spare microSD",For the witness copy and lab samples,2,11,19,Uline / Amazon US

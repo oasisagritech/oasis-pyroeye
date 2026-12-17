@@ -2,7 +2,7 @@
 
 Record two temperatures and a scale reading at one kiln. Carry the batch ID from residue intake to the plot where the char is mixed into soil. The two-kiln build uses two identical station layouts and a separate log at each kiln.
 
-[Parts and quantities](BOM.csv) · [Internal plate](enclosure/plate.scad) · [Pinout and setup](wiring/pinout.md) · [Offline logger](software/logger.py) · [Reference check](tests/check_reference.py) · [Field protocol](protocols/field_protocol.md) · [Virtual build](sim/README.md)
+[Parts and quantities](BOM.csv) · [Internal plate](enclosure/plate.scad) · [Pinout and setup](wiring/pinout.md) · [Offline logger](software/logger.py) · [Reference check](tests/check_reference.py) · [Pass/fail limits](protocols/limits.md) · [Install and auto-start](deploy/install.sh) · [Field protocol](protocols/field_protocol.md) · [Virtual build](sim/README.md)
 
 ## Run a bench replay
 
@@ -13,7 +13,7 @@ The first row carries a low-core flag. Each line is a complete JSON record. CSV 
 
 ## Run a station
 
-Install Python 3 and stage the platform GPIO/SPI backend, adafruit-blinka and adafruit-circuitpython-max31855 for the host before taking it offline. Fit the overlay and check the RTC using the wiring guide. The reference build uses MAX31855K. A MAX31856 board requires its own driver, MOSI wiring and a new bench check.
+Wire the station as in the [wiring guide](wiring/pinout.md), then, with internet for the first boot, run `sudo ./deploy/install.sh` from the repository root. It enables SPI, I²C, the DS3231 clock and the HX711 driver, installs adafruit-blinka and adafruit-circuitpython-max31855, and installs the `pyroeye` systemd service, which starts at boot and restarts after a crash (`Restart=on-failure`). Each start writes a new file in `/var/lib/pyroeye/`, named by kiln, batch and UTC time, and the service waits while the clock reads before 2026 (`software/clockcheck.py`). Put the kiln, batch and calibration in `/etc/pyroeye/station.env` and run `sudo systemctl restart pyroeye` for each new batch; `sudo systemctl stop pyroeye` ends a run cleanly. To log by hand instead: The reference build uses MAX31855K. A MAX31856 board requires its own driver, MOSI wiring and a new bench check.
 
 Use the unloaded mean count as zero. Divide the difference between loaded and unloaded mean counts by the reference mass in kg to obtain the signed span. Record the calibration sheet. Substitute those values and the actual IIO path below. Start with a new filename every time.
 
@@ -24,11 +24,11 @@ Stop with Ctrl+C. Keep the final row count and hash with the witness. Verify aga
     python3 software/logger.py verify K01-B017-01.jsonl --head "$WITNESSED_HASH"
     python3 software/logger.py csv K01-B017-01.jsonl --head "$WITNESSED_HASH" > export.csv
 
-Check the export exit status before using the CSV. The verifier reports an error for altered rows, a broken link, a partial final line or a head mismatch. Preserve damaged originals. Start a new segment and document the gap. Each segment begins with 64 zeroes as prev_hash. Compute SHA-256 over the UTF-8 JSON object without record_hash, with sorted keys, compact separators and ASCII escaping as in logger.py.
+Check the station against the [pass/fail limits](protocols/limits.md) before its first batch; `python3 software/check_run.py FILE` checks the bench hour. Check the export exit status before using the CSV. The verifier reports an error for altered rows, a broken link, a partial final line or a head mismatch. Preserve damaged originals. Start a new segment and document the gap. Each segment begins with 64 zeroes as prev_hash. Compute SHA-256 over the UTF-8 JSON object without record_hash, with sorted keys, compact separators and ASCII escaping as in logger.py.
 
 ## Build status and cost
 
-Prototype design. Verify both probe channels, the scale, the clock and power-loss recovery on the assembled station. BOM figures are planning estimates per unit in USD. The field build covers two kilns logging at the same time. Supply an existing platform foundation, approved kiln ports, phone with offline GPS, calibration equipment and lab access. Confirm capacity before weighing full bags. Freight, taxes and labour are outside the estimate.
+Prototype design. Verify both probe channels, the scale, the clock and power-loss recovery on the assembled station against the [limits](protocols/limits.md). BOM.csv gives the exact part numbers and US supplier prices in USD (checked December 2026): about **$390–475 for one kiln** and **$875–1,055 for two**. The class 1 Omega probes are most of it. Prices are planning estimates. The field build covers two kilns logging at the same time. Supply an existing platform foundation, approved kiln ports, phone with offline GPS, calibration equipment and lab access. Confirm capacity before weighing full bags. Freight, taxes and labour are outside the estimate.
 
 ## License
 
