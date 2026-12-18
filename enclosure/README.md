@@ -6,9 +6,11 @@ Internal mounting plate. The DXF is for cutting; the STL is the same outline, 3 
 
 Source: `plate.scad` (OpenSCAD 2021.01 or later). Board and sensor sizes are nominal: measure yours and edit the source before printing.
 
-| File | Size X × Y × Z (mm) |
-|---|---|
-| `stl/plate.stl` | 140 × 90 × 3 |
+| File | Size X × Y × Z (mm) | Solid volume, before (cm³) | Revision 3 (cm³) | Saved |
+|---|---|---|---|---|
+| `stl/plate.stl` | 140 × 90 × 3 | 36.8 | 28.2 | 23% |
+
+**Revision 3 (2026-12-18):** rounded corners and five lightening windows where no board tie or screw passes (at least 3 mm from every tie slot), plus a chamfered bed edge and softened top edge on the printed plate. The outline size, the four corner screw holes and the eight tie slots are unchanged. `plate.dxf` is regenerated from the same outline. `plate.scad` now draws the 2D outline by default (for DXF, as before) and the printable plate with `-D thickness=3`. Volumes are solid volumes; actual filament depends on infill. Checks: `parts_check.json` with the Oasis parts checker (`tools/parts_check/parts_check.py` in the oasisagritech-site repo).
 
 3D view: https://oasisagritech.org/designs/pyroeye/
 
