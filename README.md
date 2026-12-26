@@ -30,6 +30,12 @@ Check the station against the [pass/fail limits](protocols/limits.md) before its
 
 Prototype design. Verify both probe channels, the scale, the clock and power-loss recovery on the assembled station against the [limits](protocols/limits.md). BOM.csv gives the exact part numbers and US supplier prices in USD (checked December 2026): about **$390–475 for one kiln** and **$880–1,060 for two**. The class 1 Omega probes are most of it. Prices are planning estimates. The field build covers two kilns logging at the same time. Supply an existing platform foundation, approved kiln ports, phone with offline GPS, calibration equipment and lab access. Confirm capacity before weighing full bags. Freight, taxes and labour are outside the estimate.
 
+## Cite
+
+Haddad H. (2026). PyroEye v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847325
+
+This DOI always resolves to the latest archived version.
+
 ## License
 
 - Software: MIT, see [LICENSE](LICENSE).
