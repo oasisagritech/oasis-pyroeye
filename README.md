@@ -4,6 +4,20 @@ Record two temperatures and a scale reading at one kiln. Carry the batch ID from
 
 [Parts and quantities](BOM.csv) · [Internal plate](enclosure/plate.scad) · [Pinout and setup](wiring/pinout.md) · [Offline logger](software/logger.py) · [Reference check](tests/check_reference.py) · [Pass/fail limits](protocols/limits.md) · [Install and auto-start](deploy/install.sh) · [Field protocol](protocols/field_protocol.md) · [Virtual build](sim/README.md)
 
+## Safety first
+
+Biochar kilns are very hot and give off carbon monoxide, a gas you cannot see or smell. PyroEye is a prototype that has not been built or tested on a kiln.
+
+- Fire the kiln outdoors only, never in a building, tent or pit. Keep a carbon monoxide alarm where people work.
+- Wear heat-resistant gloves, eye protection and closed shoes. Keep children and animals away.
+- Fit thermocouples only while the kiln is cold. Never open, drill or probe a port during firing unless the kiln maker says it is safe.
+- Weigh char only after it is quenched and fully cold. Char that looks cold can still hold embers.
+- Keep the electronics, cables, power supply and scale away from heat, sparks, quench water and walkways.
+- If anyone feels dizzy, sick or has a headache, stop, move to fresh air and get medical help.
+- Follow local fire rules and permits.
+
+This list is not complete. Ask someone who runs kilns to check your set-up before the first firing.
+
 ## Run a bench replay
 
     python3 software/logger.py record demo.jsonl --demo --kiln bench --batch demo --count 3 --interval 1

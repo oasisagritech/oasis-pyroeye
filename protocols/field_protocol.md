@@ -1,5 +1,19 @@
 # From feedstock to soil
 
+## Safety first
+
+Biochar kilns are very hot and give off carbon monoxide, a gas you cannot see or smell. PyroEye is a prototype that has not been built or tested on a kiln.
+
+- Fire the kiln outdoors only, never in a building, tent or pit. Keep a carbon monoxide alarm where people work.
+- Wear heat-resistant gloves, eye protection and closed shoes. Keep children and animals away.
+- Fit thermocouples only while the kiln is cold. Never open, drill or probe a port during firing unless the kiln maker says it is safe.
+- Weigh char only after it is quenched and fully cold. Char that looks cold can still hold embers.
+- Keep the electronics, cables, power supply and scale away from heat, sparks, quench water and walkways.
+- If anyone feels dizzy, sick or has a headache, stop, move to fresh air and get medical help.
+- Follow local fire rules and permits.
+
+This list is not complete. Ask someone who runs kilns to check your set-up before the first firing.
+
 1. **Register the station.** Assign kiln, station, operator and batch IDs. Sketch both approved probe ports and insertion depths. Have the kiln operator fit the probes at cold shutdown under the equipment procedure. Place the logger outside the hot zone. Leave process controls independent. For a continuous reactor record feed rate, reactor inventory, discharge timing and lot transitions. Probe temperature alone cannot establish the shortest particle residence time.
 2. **Check the instruments.** Record probe serials and calibration certificates. Compare both channels with a traceable reference in a dry block near the operating range, including 450 °C. Disconnect each probe in turn and check the corresponding fault. Weigh zero and traceable loads spanning the planned bag range on loading and unloading. Record repeat readings, tolerances, units and reference IDs. Use the limits in [limits.md](limits.md), for example ±5 °C at 450 °C: `python3 tests/check_reference.py 450 5 449 451 450`. Reject a failed channel until corrected and retested. Compare system and RTC UTC with an independent clock before and after the run. Seal the enclosure and record its seal number.
 3. **Weigh and sample the feed.** Record material, origin, lot, time, scale segment and sequence, container tare, gross kg and net wet kg for every charge. Take increments across each lot. Seal and label a moisture specimen. Record container tare and net specimen mass before and after drying to constant mass under the selected lab method. Wet-basis moisture fraction = (wet − dry) / wet. Dry feed kg = net wet feed kg × (1 − fraction). Record the drying method, masses and operator.
