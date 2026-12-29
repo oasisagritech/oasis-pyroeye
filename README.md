@@ -1,5 +1,7 @@
 # PyroEye
 
+**Prototype (TRL 2)** · bench validation pending. This is the stage shown on [oasisagritech.org](https://oasisagritech.org/products/pyroeye/).
+
 Record two temperatures and a scale reading at one kiln. Carry the batch ID from residue intake to the plot where the char is mixed into soil. The two-kiln build uses two identical station layouts and a separate log at each kiln.
 
 [Parts and quantities](BOM.csv) · [Internal plate](enclosure/plate.scad) · [Pinout and setup](wiring/pinout.md) · [Offline logger](software/logger.py) · [Reference check](tests/check_reference.py) · [Pass/fail limits](protocols/limits.md) · [Install and auto-start](deploy/install.sh) · [Field protocol](protocols/field_protocol.md) · [Virtual build](sim/README.md)
@@ -46,7 +48,7 @@ Prototype design. Verify both probe channels, the scale, the clock and power-los
 
 ## Cite
 
-Haddad H. (2026). PyroEye v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847325
+Haddad H. (2026). PyroEye v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847325
 
 This DOI always resolves to the latest archived version.
 
